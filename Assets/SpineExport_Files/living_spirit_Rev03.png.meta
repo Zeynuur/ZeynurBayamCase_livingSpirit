@@ -1,0 +1,6318 @@
+fileFormatVersion: 2
+guid: d5de389613867f94ab11a50c1e445582
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 725355018582523328
+    second: living_spirit_Rev03_0
+  - first:
+      213: 4365467913828890152
+    second: living_spirit_Rev03_1
+  - first:
+      213: 3112126572238263975
+    second: living_spirit_Rev03_2
+  - first:
+      213: 1166106552883538698
+    second: living_spirit_Rev03_3
+  - first:
+      213: 5763066520413158888
+    second: living_spirit_Rev03_4
+  - first:
+      213: -8299723245093863016
+    second: living_spirit_Rev03_5
+  - first:
+      213: 6203646201175390192
+    second: living_spirit_Rev03_6
+  - first:
+      213: 1855246947427008962
+    second: living_spirit_Rev03_7
+  - first:
+      213: 3212836853875202597
+    second: living_spirit_Rev03_8
+  - first:
+      213: 1697377152680533395
+    second: living_spirit_Rev03_9
+  - first:
+      213: -6603986223853213023
+    second: living_spirit_Rev03_10
+  - first:
+      213: 4061766296669832094
+    second: living_spirit_Rev03_11
+  - first:
+      213: -62570403792304057
+    second: living_spirit_Rev03_12
+  - first:
+      213: 1079317685625058901
+    second: living_spirit_Rev03_13
+  - first:
+      213: 7940092023337158014
+    second: living_spirit_Rev03_14
+  - first:
+      213: -4562021466039354138
+    second: living_spirit_Rev03_15
+  - first:
+      213: 5926851957502103306
+    second: living_spirit_Rev03_16
+  - first:
+      213: -931106491630109483
+    second: living_spirit_Rev03_17
+  - first:
+      213: -8388237967191007103
+    second: living_spirit_Rev03_18
+  - first:
+      213: -1472238037820237184
+    second: living_spirit_Rev03_19
+  - first:
+      213: -7110617199287400310
+    second: living_spirit_Rev03_20
+  - first:
+      213: -1079220709250422
+    second: living_spirit_Rev03_21
+  - first:
+      213: -5990957726016184888
+    second: living_spirit_Rev03_22
+  - first:
+      213: 8507123426886658270
+    second: living_spirit_Rev03_23
+  - first:
+      213: -7646711246164335464
+    second: living_spirit_Rev03_24
+  - first:
+      213: -8695285540531130757
+    second: living_spirit_Rev03_25
+  - first:
+      213: 8945389191923062190
+    second: living_spirit_Rev03_26
+  - first:
+      213: -3537100008530388155
+    second: living_spirit_Rev03_27
+  - first:
+      213: -2722459927459372772
+    second: living_spirit_Rev03_28
+  - first:
+      213: -2576400125349945958
+    second: living_spirit_Rev03_29
+  - first:
+      213: 6595091771391889980
+    second: living_spirit_Rev03_30
+  - first:
+      213: 6545001563707161706
+    second: living_spirit_Rev03_31
+  - first:
+      213: 4059136096574628977
+    second: living_spirit_Rev03_32
+  - first:
+      213: 6704315556955588950
+    second: living_spirit_Rev03_33
+  - first:
+      213: 2249856521453281189
+    second: living_spirit_Rev03_34
+  - first:
+      213: -2005127982428470390
+    second: living_spirit_Rev03_35
+  - first:
+      213: 5633992981068111575
+    second: living_spirit_Rev03_36
+  - first:
+      213: -3470487778697537331
+    second: living_spirit_Rev03_37
+  - first:
+      213: -765451525668130537
+    second: living_spirit_Rev03_38
+  - first:
+      213: -7817027947013909602
+    second: living_spirit_Rev03_39
+  - first:
+      213: -3880829627468542294
+    second: living_spirit_Rev03_40
+  - first:
+      213: 5299836224007324079
+    second: living_spirit_Rev03_41
+  - first:
+      213: 6998350721182115972
+    second: living_spirit_Rev03_42
+  - first:
+      213: 6769881371049349849
+    second: living_spirit_Rev03_43
+  - first:
+      213: -7072192215978243845
+    second: living_spirit_Rev03_44
+  - first:
+      213: 4676449761676077354
+    second: living_spirit_Rev03_45
+  - first:
+      213: 6029902646242961931
+    second: living_spirit_Rev03_46
+  - first:
+      213: 201339610119211841
+    second: living_spirit_Rev03_47
+  - first:
+      213: -4974758225504847142
+    second: living_spirit_Rev03_48
+  - first:
+      213: 1823585083468347183
+    second: living_spirit_Rev03_49
+  - first:
+      213: 4849621583247966698
+    second: living_spirit_Rev03_50
+  - first:
+      213: 1421617665752724520
+    second: living_spirit_Rev03_51
+  - first:
+      213: 8027101155828973603
+    second: living_spirit_Rev03_52
+  - first:
+      213: 2707621829120424124
+    second: living_spirit_Rev03_53
+  - first:
+      213: -4659918475343648617
+    second: living_spirit_Rev03_54
+  - first:
+      213: 132779015039045060
+    second: living_spirit_Rev03_55
+  - first:
+      213: -5293579453452293374
+    second: living_spirit_Rev03_56
+  - first:
+      213: -3496450540548347760
+    second: living_spirit_Rev03_57
+  - first:
+      213: -4202689939792205443
+    second: living_spirit_Rev03_58
+  - first:
+      213: -5929136504754580453
+    second: living_spirit_Rev03_59
+  - first:
+      213: 2716830092576124115
+    second: living_spirit_Rev03_60
+  - first:
+      213: 215083783793622133
+    second: living_spirit_Rev03_61
+  - first:
+      213: 3244091675423397517
+    second: living_spirit_Rev03_62
+  - first:
+      213: -4174961830609512715
+    second: living_spirit_Rev03_63
+  - first:
+      213: 6181573196881514444
+    second: living_spirit_Rev03_64
+  - first:
+      213: 6081399761800580583
+    second: living_spirit_Rev03_65
+  - first:
+      213: 5192320532904606900
+    second: living_spirit_Rev03_66
+  - first:
+      213: -3202520374451804276
+    second: living_spirit_Rev03_67
+  - first:
+      213: -3784602662223709
+    second: living_spirit_Rev03_68
+  - first:
+      213: -349412175634101108
+    second: living_spirit_Rev03_69
+  - first:
+      213: 3273519173974964158
+    second: living_spirit_Rev03_70
+  - first:
+      213: 3914438137351913140
+    second: living_spirit_Rev03_71
+  - first:
+      213: -7832006910599720397
+    second: living_spirit_Rev03_72
+  - first:
+      213: 6564510311995130692
+    second: living_spirit_Rev03_73
+  - first:
+      213: -2441579085523397139
+    second: living_spirit_Rev03_74
+  - first:
+      213: -7002636483919242154
+    second: living_spirit_Rev03_75
+  - first:
+      213: 2164958686977778313
+    second: living_spirit_Rev03_76
+  - first:
+      213: 8946367409905091818
+    second: living_spirit_Rev03_77
+  - first:
+      213: 2363665024137038575
+    second: living_spirit_Rev03_78
+  - first:
+      213: 4831169813734659181
+    second: living_spirit_Rev03_79
+  - first:
+      213: -6681541478902847847
+    second: living_spirit_Rev03_80
+  - first:
+      213: 4248895861078740705
+    second: living_spirit_Rev03_81
+  - first:
+      213: 5811558151155434125
+    second: living_spirit_Rev03_82
+  - first:
+      213: 1707222833008062066
+    second: living_spirit_Rev03_83
+  - first:
+      213: -3504565841690561024
+    second: living_spirit_Rev03_84
+  - first:
+      213: 1232550326406392615
+    second: living_spirit_Rev03_85
+  - first:
+      213: -4033167990431709321
+    second: living_spirit_Rev03_86
+  - first:
+      213: 3754160739591247563
+    second: living_spirit_Rev03_87
+  - first:
+      213: 7121712408910608641
+    second: living_spirit_Rev03_88
+  - first:
+      213: 901031813528681838
+    second: living_spirit_Rev03_89
+  - first:
+      213: -7459323866262201074
+    second: living_spirit_Rev03_90
+  - first:
+      213: -3817534647990445343
+    second: living_spirit_Rev03_91
+  - first:
+      213: -364919917162145657
+    second: living_spirit_Rev03_92
+  - first:
+      213: 5140408785524052359
+    second: living_spirit_Rev03_93
+  - first:
+      213: -4687692370280969242
+    second: living_spirit_Rev03_94
+  - first:
+      213: -5661930446901463974
+    second: living_spirit_Rev03_95
+  - first:
+      213: 6894230774728901417
+    second: living_spirit_Rev03_96
+  - first:
+      213: 8968289212529869260
+    second: living_spirit_Rev03_97
+  - first:
+      213: 5618159901036841768
+    second: living_spirit_Rev03_98
+  - first:
+      213: -3657435259472500380
+    second: living_spirit_Rev03_99
+  - first:
+      213: -3113784334506098028
+    second: living_spirit_Rev03_100
+  - first:
+      213: 832496950504985620
+    second: living_spirit_Rev03_101
+  - first:
+      213: -1639746756108010098
+    second: living_spirit_Rev03_102
+  - first:
+      213: -4250899882958972762
+    second: living_spirit_Rev03_103
+  - first:
+      213: -6463492199353825431
+    second: living_spirit_Rev03_104
+  - first:
+      213: -1753369654227489441
+    second: living_spirit_Rev03_105
+  - first:
+      213: 606781341006277201
+    second: living_spirit_Rev03_106
+  - first:
+      213: -5936281115276908397
+    second: living_spirit_Rev03_107
+  - first:
+      213: -6909806420729511065
+    second: living_spirit_Rev03_108
+  - first:
+      213: -3405567025441886916
+    second: living_spirit_Rev03_109
+  - first:
+      213: 8208448963365851748
+    second: living_spirit_Rev03_110
+  - first:
+      213: -7472658175163838130
+    second: living_spirit_Rev03_111
+  - first:
+      213: 5504680878656635413
+    second: living_spirit_Rev03_112
+  - first:
+      213: 8831527561346665039
+    second: living_spirit_Rev03_113
+  - first:
+      213: 6737442385971413861
+    second: living_spirit_Rev03_114
+  - first:
+      213: -7914388534169681396
+    second: living_spirit_Rev03_115
+  - first:
+      213: 5673977207013945742
+    second: living_spirit_Rev03_116
+  - first:
+      213: -7503272342402920805
+    second: living_spirit_Rev03_117
+  - first:
+      213: 3016900251262999774
+    second: living_spirit_Rev03_118
+  - first:
+      213: -935497590095231505
+    second: living_spirit_Rev03_119
+  - first:
+      213: 5685928442628645449
+    second: living_spirit_Rev03_120
+  - first:
+      213: -7589305562822478018
+    second: living_spirit_Rev03_121
+  - first:
+      213: 540287209122387690
+    second: living_spirit_Rev03_122
+  - first:
+      213: -3949885515165899161
+    second: living_spirit_Rev03_123
+  - first:
+      213: -8578499815352809145
+    second: living_spirit_Rev03_124
+  - first:
+      213: 3242051982599735520
+    second: living_spirit_Rev03_125
+  - first:
+      213: -3945300721569984673
+    second: living_spirit_Rev03_126
+  - first:
+      213: 6043143925064290623
+    second: living_spirit_Rev03_127
+  - first:
+      213: 2727642465695329775
+    second: living_spirit_Rev03_128
+  - first:
+      213: -2137333855973058058
+    second: living_spirit_Rev03_129
+  - first:
+      213: -2911867912886982850
+    second: living_spirit_Rev03_130
+  - first:
+      213: -5796003985265217487
+    second: living_spirit_Rev03_131
+  - first:
+      213: -7909812659627629796
+    second: living_spirit_Rev03_132
+  - first:
+      213: -7473287801796004639
+    second: living_spirit_Rev03_133
+  - first:
+      213: 988608554365915613
+    second: living_spirit_Rev03_134
+  - first:
+      213: -8528406730536632156
+    second: living_spirit_Rev03_135
+  - first:
+      213: -4337998637867789692
+    second: living_spirit_Rev03_136
+  - first:
+      213: -6820389236364711160
+    second: living_spirit_Rev03_137
+  - first:
+      213: 764706125724529355
+    second: living_spirit_Rev03_138
+  - first:
+      213: 4484472668154352876
+    second: living_spirit_Rev03_139
+  - first:
+      213: -7856279790247020017
+    second: living_spirit_Rev03_140
+  - first:
+      213: -4461694391310115248
+    second: living_spirit_Rev03_141
+  - first:
+      213: 8772022755671412569
+    second: living_spirit_Rev03_142
+  - first:
+      213: -4125732910490264725
+    second: living_spirit_Rev03_143
+  - first:
+      213: -2691814116635362511
+    second: living_spirit_Rev03_144
+  - first:
+      213: 8171482610470387428
+    second: living_spirit_Rev03_145
+  - first:
+      213: 8130592634596911687
+    second: living_spirit_Rev03_146
+  - first:
+      213: 1823985303814737942
+    second: living_spirit_Rev03_147
+  - first:
+      213: 4764634494282071166
+    second: living_spirit_Rev03_148
+  - first:
+      213: -5180122175653867231
+    second: living_spirit_Rev03_149
+  - first:
+      213: 2835305778336675507
+    second: living_spirit_Rev03_150
+  - first:
+      213: 4231549172800152781
+    second: living_spirit_Rev03_151
+  - first:
+      213: 5967886091613280633
+    second: living_spirit_Rev03_152
+  - first:
+      213: 6472909608977565344
+    second: living_spirit_Rev03_153
+  - first:
+      213: 7509961512330375560
+    second: living_spirit_Rev03_154
+  - first:
+      213: 673349463826307970
+    second: living_spirit_Rev03_155
+  - first:
+      213: -1274871505972230188
+    second: living_spirit_Rev03_156
+  - first:
+      213: 6153552195723106818
+    second: living_spirit_Rev03_157
+  - first:
+      213: 2964658460751307872
+    second: living_spirit_Rev03_158
+  - first:
+      213: 1286596289889223886
+    second: living_spirit_Rev03_159
+  - first:
+      213: 7980031521014522630
+    second: living_spirit_Rev03_160
+  - first:
+      213: 4235432221930675354
+    second: living_spirit_Rev03_161
+  - first:
+      213: 403113178656921191
+    second: living_spirit_Rev03_162
+  - first:
+      213: -530607454466988780
+    second: living_spirit_Rev03_163
+  - first:
+      213: -2029669026002400389
+    second: living_spirit_Rev03_164
+  - first:
+      213: 5230923633481020225
+    second: living_spirit_Rev03_165
+  - first:
+      213: 8227409767073315620
+    second: living_spirit_Rev03_166
+  - first:
+      213: -7966905140097108142
+    second: living_spirit_Rev03_167
+  - first:
+      213: 7010401238226891465
+    second: living_spirit_Rev03_168
+  - first:
+      213: -298566677206104545
+    second: living_spirit_Rev03_169
+  - first:
+      213: -7656757914830510505
+    second: living_spirit_Rev03_170
+  - first:
+      213: -2197812116168582025
+    second: living_spirit_Rev03_171
+  - first:
+      213: -8540382307972806367
+    second: living_spirit_Rev03_172
+  - first:
+      213: -8711257432385650949
+    second: living_spirit_Rev03_173
+  - first:
+      213: -5794037100375871242
+    second: living_spirit_Rev03_174
+  - first:
+      213: -6812203835801469734
+    second: living_spirit_Rev03_175
+  - first:
+      213: 4622096536321428437
+    second: living_spirit_Rev03_176
+  - first:
+      213: 6084282948225510770
+    second: living_spirit_Rev03_177
+  - first:
+      213: 8416052409080866936
+    second: living_spirit_Rev03_178
+  - first:
+      213: 8911353207466146387
+    second: living_spirit_Rev03_179
+  - first:
+      213: -212899848373152677
+    second: living_spirit_Rev03_180
+  - first:
+      213: -5582431550533492904
+    second: living_spirit_Rev03_181
+  - first:
+      213: -3423850230500284116
+    second: living_spirit_Rev03_182
+  - first:
+      213: -8257294136305987811
+    second: living_spirit_Rev03_183
+  - first:
+      213: -1643746576898978250
+    second: living_spirit_Rev03_184
+  - first:
+      213: -744576119764991289
+    second: living_spirit_Rev03_185
+  - first:
+      213: -6173168352313375568
+    second: living_spirit_Rev03_186
+  - first:
+      213: -2922283983484379151
+    second: living_spirit_Rev03_187
+  - first:
+      213: 2950697270565774551
+    second: living_spirit_Rev03_188
+  - first:
+      213: 6792649046163216963
+    second: living_spirit_Rev03_189
+  - first:
+      213: -8759918895987111940
+    second: living_spirit_Rev03_190
+  - first:
+      213: -3682133438411531101
+    second: living_spirit_Rev03_191
+  - first:
+      213: -7675979588963615119
+    second: living_spirit_Rev03_192
+  - first:
+      213: -4253555336906201123
+    second: living_spirit_Rev03_193
+  - first:
+      213: 2608163405858535864
+    second: living_spirit_Rev03_194
+  - first:
+      213: -2910122295970333901
+    second: living_spirit_Rev03_195
+  - first:
+      213: 1595372517524589050
+    second: living_spirit_Rev03_196
+  - first:
+      213: 1045850446829326180
+    second: living_spirit_Rev03_197
+  - first:
+      213: 7015067966537694982
+    second: living_spirit_Rev03_198
+  - first:
+      213: -6671154863174258461
+    second: living_spirit_Rev03_199
+  - first:
+      213: 6443394722088061704
+    second: living_spirit_Rev03_200
+  - first:
+      213: -466241950621041534
+    second: living_spirit_Rev03_201
+  - first:
+      213: -1899291731275242381
+    second: living_spirit_Rev03_202
+  - first:
+      213: -7772236418347346067
+    second: living_spirit_Rev03_203
+  - first:
+      213: -3629991236911653579
+    second: living_spirit_Rev03_204
+  - first:
+      213: 9184271251052607359
+    second: living_spirit_Rev03_205
+  - first:
+      213: 4185356864244844825
+    second: living_spirit_Rev03_206
+  - first:
+      213: -7926395169017388900
+    second: living_spirit_Rev03_207
+  - first:
+      213: -2191438154970217495
+    second: living_spirit_Rev03_208
+  - first:
+      213: -8735776663057512856
+    second: living_spirit_Rev03_209
+  - first:
+      213: -8905548636655268391
+    second: living_spirit_Rev03_210
+  - first:
+      213: 2552405164712984510
+    second: living_spirit_Rev03_211
+  - first:
+      213: -1279837529532492463
+    second: living_spirit_Rev03_212
+  - first:
+      213: -4499774264466506002
+    second: living_spirit_Rev03_213
+  - first:
+      213: 1944130308875254398
+    second: living_spirit_Rev03_214
+  - first:
+      213: -4050618778950617842
+    second: living_spirit_Rev03_215
+  - first:
+      213: 532059878460127289
+    second: living_spirit_Rev03_216
+  - first:
+      213: 6599264886666406007
+    second: living_spirit_Rev03_217
+  - first:
+      213: 3229817613285882906
+    second: living_spirit_Rev03_218
+  - first:
+      213: -3098584265994534173
+    second: living_spirit_Rev03_219
+  - first:
+      213: -9057956328542404216
+    second: living_spirit_Rev03_220
+  - first:
+      213: 401223829995012612
+    second: living_spirit_Rev03_221
+  - first:
+      213: 1615614017095525588
+    second: living_spirit_Rev03_222
+  - first:
+      213: -2184510998879353694
+    second: living_spirit_Rev03_223
+  - first:
+      213: -3055515419157316909
+    second: living_spirit_Rev03_224
+  - first:
+      213: -5326671769222050553
+    second: living_spirit_Rev03_225
+  - first:
+      213: -4954719136698535404
+    second: living_spirit_Rev03_226
+  - first:
+      213: -2944086175038057813
+    second: living_spirit_Rev03_227
+  - first:
+      213: 6094728488109489881
+    second: living_spirit_Rev03_228
+  - first:
+      213: 5443571152518974463
+    second: living_spirit_Rev03_229
+  - first:
+      213: 6098040087921479380
+    second: living_spirit_Rev03_230
+  - first:
+      213: 6185373018951066193
+    second: living_spirit_Rev03_231
+  - first:
+      213: -6589712126246088758
+    second: living_spirit_Rev03_232
+  - first:
+      213: -7351109529886830711
+    second: living_spirit_Rev03_233
+  - first:
+      213: -3779483718290901791
+    second: living_spirit_Rev03_234
+  - first:
+      213: 7276189606286590824
+    second: living_spirit_Rev03_235
+  - first:
+      213: 5522113764682459166
+    second: living_spirit_Rev03_236
+  - first:
+      213: -8296201836257024987
+    second: living_spirit_Rev03_237
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: living_spirit_Rev03_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1960
+        width: 317
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd78aadb8af01a00800000000000000
+      internalID: 725355018582523328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_1
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2277
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826f22a30f1459c30800000000000000
+      internalID: 4365467913828890152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_2
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 2276
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6d052f0ae703b20800000000000000
+      internalID: 3112126572238263975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_3
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 2276
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0be0e64bb7de2010800000000000000
+      internalID: 1166106552883538698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_4
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1901
+        width: 202
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed3c2e57768aff40800000000000000
+      internalID: 5763066520413158888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_5
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 2286
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891c022bea571dc80800000000000000
+      internalID: -8299723245093863016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_6
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1947
+        width: 270
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7b2450a57c71650800000000000000
+      internalID: 6203646201175390192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_7
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 2230
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1c308e4492fb910800000000000000
+      internalID: 1855246947427008962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_8
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 2230
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ad384a81a469c20800000000000000
+      internalID: 3212836853875202597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_9
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 2230
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d136bf68b4e8710800000000000000
+      internalID: 1697377152680533395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_10
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 2171
+        width: 243
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aae7a1d48de954a0800000000000000
+      internalID: -6603986223853213023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_11
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 2163
+        width: 209
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93c8a93dea4e5830800000000000000
+      internalID: 4061766296669832094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_12
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 2163
+        width: 129
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748c18c9c84b12ff0800000000000000
+      internalID: -62570403792304057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_13
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 2153
+        width: 168
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5567a7377b18afe00800000000000000
+      internalID: 1079317685625058901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_14
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 2153
+        width: 111
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e758ce670afd03e60800000000000000
+      internalID: 7940092023337158014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_15
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 2134
+        width: 134
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec7403b5a170b0c0800000000000000
+      internalID: -4562021466039354138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_16
+      rect:
+        serializedVersion: 2
+        x: 2401
+        y: 2078
+        width: 79
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fcd3b1478604250800000000000000
+      internalID: 5926851957502103306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_17
+      rect:
+        serializedVersion: 2
+        x: 2865
+        y: 2276
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcb35e349b0413f0800000000000000
+      internalID: -931106491630109483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_18
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2205
+        width: 71
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180a22af20ef69b80800000000000000
+      internalID: -8388237967191007103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_19
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1907
+        width: 155
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a18ea0e4f819be0800000000000000
+      internalID: -1472238037820237184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_20
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 2262
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8801b6b453025d90800000000000000
+      internalID: -7110617199287400310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_21
+      rect:
+        serializedVersion: 2
+        x: 2507
+        y: 2223
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8aadf8547a2cfff0800000000000000
+      internalID: -1079220709250422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_22
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 2230
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd5c6c80b7dbdca0800000000000000
+      internalID: -5990957726016184888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_23
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 2214
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8abff1faf5f0670800000000000000
+      internalID: 8507123426886658270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_24
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 2094
+        width: 138
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894e368b2ac61e590800000000000000
+      internalID: -7646711246164335464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_25
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 2171
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e2d08ded3245780800000000000000
+      internalID: -8695285540531130757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_26
+      rect:
+        serializedVersion: 2
+        x: 2924
+        y: 2232
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5513a4318642c70800000000000000
+      internalID: 8945389191923062190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_27
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 2110
+        width: 73
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bd3885842b9eec0800000000000000
+      internalID: -3537100008530388155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_28
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 1810
+        width: 323
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c116c84ce11e73ad0800000000000000
+      internalID: -2722459927459372772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_29
+      rect:
+        serializedVersion: 2
+        x: 2862
+        y: 2203
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d9e318cb9ce3cd0800000000000000
+      internalID: -2576400125349945958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_30
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 1808
+        width: 185
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c325ae61609768b50800000000000000
+      internalID: 6595091771391889980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_31
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 2078
+        width: 100
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c342bce3484da50800000000000000
+      internalID: 6545001563707161706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_32
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 2161
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174eb4b06c2f45830800000000000000
+      internalID: 4059136096574628977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_33
+      rect:
+        serializedVersion: 2
+        x: 2938
+        y: 2169
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65986726a738a0d50800000000000000
+      internalID: 6704315556955588950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_34
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 1807
+        width: 344
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af91d40698193f10800000000000000
+      internalID: 2249856521453281189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_35
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 1805
+        width: 240
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83c72e39ba5c24e0800000000000000
+      internalID: -2005127982428470390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_36
+      rect:
+        serializedVersion: 2
+        x: 2534
+        y: 2141
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dedb9f14c6ff2e40800000000000000
+      internalID: 5633992981068111575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_37
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 2143
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc81661b0c956dfc0800000000000000
+      internalID: -3470487778697537331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_38
+      rect:
+        serializedVersion: 2
+        x: 2863
+        y: 2082
+        width: 33
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71135c794e19065f0800000000000000
+      internalID: -765451525668130537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_39
+      rect:
+        serializedVersion: 2
+        x: 2909
+        y: 2128
+        width: 74
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e935fe2af76548390800000000000000
+      internalID: -7817027947013909602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_40
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 1802
+        width: 241
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae0dece306842ac0800000000000000
+      internalID: -3880829627468542294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_41
+      rect:
+        serializedVersion: 2
+        x: 2536
+        y: 2094
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa144bb47fccc8940800000000000000
+      internalID: 5299836224007324079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_42
+      rect:
+        serializedVersion: 2
+        x: 2601
+        y: 2118
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488a8ade6e22f1160800000000000000
+      internalID: 6998350721182115972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_43
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 2054
+        width: 74
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d25ee41d3373fd50800000000000000
+      internalID: 6769881371049349849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_44
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 2095
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8855f46a68add90800000000000000
+      internalID: -7072192215978243845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_45
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1960
+        width: 74
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29a9a6084616e040800000000000000
+      internalID: 4676449761676077354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_46
+      rect:
+        serializedVersion: 2
+        x: 2399
+        y: 2002
+        width: 51
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0aef7b42848ea350800000000000000
+      internalID: 6029902646242961931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_47
+      rect:
+        serializedVersion: 2
+        x: 2452
+        y: 2002
+        width: 64
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b0f540f4d4bc200800000000000000
+      internalID: 201339610119211841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_48
+      rect:
+        serializedVersion: 2
+        x: 2518
+        y: 1953
+        width: 138
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adab45550cb16fab0800000000000000
+      internalID: -4974758225504847142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_49
+      rect:
+        serializedVersion: 2
+        x: 2658
+        y: 1939
+        width: 220
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27f4ddb8fcae4910800000000000000
+      internalID: 1823585083468347183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_50
+      rect:
+        serializedVersion: 2
+        x: 2878
+        y: 1988
+        width: 100
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae10094b2215d4340800000000000000
+      internalID: 4849621583247966698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_51
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 1944
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8247c952cb99ab310800000000000000
+      internalID: 1421617665752724520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_52
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1942
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3204059c8fdf56f60800000000000000
+      internalID: 8027101155828973603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_53
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1901
+        width: 76
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8f0de35b7639520800000000000000
+      internalID: 2707621829120424124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_54
+      rect:
+        serializedVersion: 2
+        x: 2402
+        y: 1949
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798acd206d4a45fb0800000000000000
+      internalID: -4659918475343648617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_55
+      rect:
+        serializedVersion: 2
+        x: 2458
+        y: 1850
+        width: 200
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd47098fc9b7d100800000000000000
+      internalID: 132779015039045060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_56
+      rect:
+        serializedVersion: 2
+        x: 2884
+        y: 1941
+        width: 63
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b6bae988d6986b0800000000000000
+      internalID: -5293579453452293374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_57
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1328
+        width: 326
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098a4e322cc1a7fc0800000000000000
+      internalID: -3496450540548347760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_58
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1816
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79e39d34cb0da5c0800000000000000
+      internalID: -4202689939792205443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_59
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1816
+        width: 75
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b145d4943c977bda0800000000000000
+      internalID: -5929136504754580453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_60
+      rect:
+        serializedVersion: 2
+        x: 2401
+        y: 1873
+        width: 56
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc6717239e14b520800000000000000
+      internalID: 2716830092576124115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_61
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 1854
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c37f1df812cf200800000000000000
+      internalID: 215083783793622133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_62
+      rect:
+        serializedVersion: 2
+        x: 2730
+        y: 1865
+        width: 94
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86d96cd034550d20800000000000000
+      internalID: 3244091675423397517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_63
+      rect:
+        serializedVersion: 2
+        x: 2798
+        y: 1899
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f694bfb55e8f06c0800000000000000
+      internalID: -4174961830609512715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_64
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1739
+        width: 102
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfc239321c59c550800000000000000
+      internalID: 6181573196881514444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_65
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 1816
+        width: 56
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edc44bdcd8756450800000000000000
+      internalID: 6081399761800580583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_66
+      rect:
+        serializedVersion: 2
+        x: 2398
+        y: 1797
+        width: 60
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcfebbb304de0840800000000000000
+      internalID: 5192320532904606900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_67
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 1661
+        width: 200
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8769d6efac5e83d0800000000000000
+      internalID: -3202520374451804276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_68
+      rect:
+        serializedVersion: 2
+        x: 2669
+        y: 1798
+        width: 43
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0c3b68ced82fff0800000000000000
+      internalID: -3784602662223709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_69
+      rect:
+        serializedVersion: 2
+        x: 2820
+        y: 1824
+        width: 64
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c022f3a73a62bf0800000000000000
+      internalID: -349412175634101108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_70
+      rect:
+        serializedVersion: 2
+        x: 2911
+        y: 1765
+        width: 75
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7353a4850ed6d20800000000000000
+      internalID: 3273519173974964158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_71
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1325
+        width: 333
+        height: 491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be3a101fb0e25630800000000000000
+      internalID: 3914438137351913140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_72
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1765
+        width: 99
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3329c47e53f1f4390800000000000000
+      internalID: -7832006910599720397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_73
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 1764
+        width: 84
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443cbd63953d91b50800000000000000
+      internalID: 6564510311995130692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_74
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1764
+        width: 60
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5da5cf1c4cd1ed0800000000000000
+      internalID: -2441579085523397139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_75
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1764
+        width: 60
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c9dcc2833a1de90800000000000000
+      internalID: -7002636483919242154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_76
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1746
+        width: 62
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982e4b2947a7b0e10800000000000000
+      internalID: 2164958686977778313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_77
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 1737
+        width: 55
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4468962c1e72c70800000000000000
+      internalID: 8946367409905091818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_78
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 1770
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea04b3f0dc6dc020800000000000000
+      internalID: 2363665024137038575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_79
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 1738
+        width: 87
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d649e355953cb0340800000000000000
+      internalID: 4831169813734659181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_80
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 1738
+        width: 41
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99625fddc656643a0800000000000000
+      internalID: -6681541478902847847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_81
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 1738
+        width: 51
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eec937264c17fa30800000000000000
+      internalID: 4248895861078740705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_82
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 1737
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d824527f85dc6a050800000000000000
+      internalID: 5811558151155434125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_83
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 1736
+        width: 54
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ea1e11f1641b710800000000000000
+      internalID: 1707222833008062066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_84
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 1737
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006f01a5fe74d5fc0800000000000000
+      internalID: -3504565841690561024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_85
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 1736
+        width: 19
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bae35ddf5ea1110800000000000000
+      internalID: 1232550326406392615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_86
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 1678
+        width: 196
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77787d2d41f4708c0800000000000000
+      internalID: -4033167990431709321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_87
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 1671
+        width: 79
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6dd016d45791430800000000000000
+      internalID: 3754160739591247563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_88
+      rect:
+        serializedVersion: 2
+        x: 2115
+        y: 1672
+        width: 149
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109bb9514b765d260800000000000000
+      internalID: 7121712408910608641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_89
+      rect:
+        serializedVersion: 2
+        x: 2266
+        y: 1672
+        width: 192
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6df3b819ab118c00800000000000000
+      internalID: 901031813528681838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_90
+      rect:
+        serializedVersion: 2
+        x: 2661
+        y: 1752
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d19def6782b7890800000000000000
+      internalID: -7459323866262201074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_91
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1325
+        width: 260
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea98ccb674650bc0800000000000000
+      internalID: -3817534647990445343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_92
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 1737
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788d51ec44b8feaf0800000000000000
+      internalID: -364919917162145657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_93
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 1323
+        width: 351
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781557d2e86665740800000000000000
+      internalID: 5140408785524052359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_94
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1737
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb081d20a8f1feb0800000000000000
+      internalID: -4687692370280969242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_95
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 1678
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a543879b148cc61b0800000000000000
+      internalID: -5661930446901463974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_96
+      rect:
+        serializedVersion: 2
+        x: 2661
+        y: 1517
+        width: 235
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9234847cc5a3daf50800000000000000
+      internalID: 6894230774728901417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_97
+      rect:
+        serializedVersion: 2
+        x: 2897
+        y: 1735
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc18fc3d583c57c70800000000000000
+      internalID: 8968289212529869260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_98
+      rect:
+        serializedVersion: 2
+        x: 2912
+        y: 1689
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b05a8e9a6b7fd40800000000000000
+      internalID: 5618159901036841768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_99
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 1690
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469272a620e2e3dc0800000000000000
+      internalID: -3657435259472500380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_100
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 1688
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492869235ad99c4d0800000000000000
+      internalID: -3113784334506098028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_101
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 1678
+        width: 37
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4141273d09f9d8b00800000000000000
+      internalID: 832496950504985620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_102
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 1323
+        width: 344
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d359853037e39e0800000000000000
+      internalID: -1639746756108010098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_103
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 1603
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a81b742415c105c0800000000000000
+      internalID: -4250899882958972762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_104
+      rect:
+        serializedVersion: 2
+        x: 2161
+        y: 1493
+        width: 141
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967c109f6101d46a0800000000000000
+      internalID: -6463492199353825431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_105
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 1493
+        width: 199
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d22d7d697caa7e0800000000000000
+      internalID: -1753369654227489441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_106
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 1576
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aa30f2a68bb6800800000000000000
+      internalID: 606781341006277201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_107
+      rect:
+        serializedVersion: 2
+        x: 2549
+        y: 1622
+        width: 74
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3986f0507c71e9da0800000000000000
+      internalID: -5936281115276908397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_108
+      rect:
+        serializedVersion: 2
+        x: 2896
+        y: 1588
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76344b98baf6b10a0800000000000000
+      internalID: -6909806420729511065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_109
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1385
+        width: 92
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3da0c575defcb0d0800000000000000
+      internalID: -3405567025441886916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_110
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1501
+        width: 57
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462585a87d44ae170800000000000000
+      internalID: 8208448963365851748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_111
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 1527
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41d0754bf8cb4890800000000000000
+      internalID: -7472658175163838130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_112
+      rect:
+        serializedVersion: 2
+        x: 2508
+        y: 1310
+        width: 153
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512c636181e846c40800000000000000
+      internalID: 5504680878656635413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_113
+      rect:
+        serializedVersion: 2
+        x: 2905
+        y: 1488
+        width: 81
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ac32e8683ef8a70800000000000000
+      internalID: 8831527561346665039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_114
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1329
+        width: 100
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5638c7e4724308d50800000000000000
+      internalID: 6737442385971413861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_115
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 1469
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0244667f817a2290800000000000000
+      internalID: -7914388534169681396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_116
+      rect:
+        serializedVersion: 2
+        x: 2161
+        y: 1407
+        width: 78
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81babf25340ebe40800000000000000
+      internalID: 5673977207013945742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_117
+      rect:
+        serializedVersion: 2
+        x: 2283
+        y: 1470
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e8f020f850fd790800000000000000
+      internalID: -7503272342402920805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_118
+      rect:
+        serializedVersion: 2
+        x: 2327
+        y: 1469
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc51575bce2ed920800000000000000
+      internalID: 3016900251262999774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_119
+      rect:
+        serializedVersion: 2
+        x: 2386
+        y: 1310
+        width: 122
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5c326f5e17403f0800000000000000
+      internalID: -935497590095231505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_120
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1490
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942ab211bc978ee40800000000000000
+      internalID: 5685928442628645449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_121
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 1406
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37f11cecce5da690800000000000000
+      internalID: -7589305562822478018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_122
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 1425
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae65d68aa5c7f7700800000000000000
+      internalID: 540287209122387690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_123
+      rect:
+        serializedVersion: 2
+        x: 2363
+        y: 1434
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76663152d003f29c0800000000000000
+      internalID: -3949885515165899161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_124
+      rect:
+        serializedVersion: 2
+        x: 2662
+        y: 1427
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74944286edb03f880800000000000000
+      internalID: -8578499815352809145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_125
+      rect:
+        serializedVersion: 2
+        x: 2905
+        y: 1426
+        width: 83
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8453ed9151efc20800000000000000
+      internalID: 3242051982599735520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_126
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1351
+        width: 51
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f8ab695e97f39c0800000000000000
+      internalID: -3945300721569984673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_127
+      rect:
+        serializedVersion: 2
+        x: 2281
+        y: 1410
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f315404c16f8dd350800000000000000
+      internalID: 6043143925064290623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_128
+      rect:
+        serializedVersion: 2
+        x: 2309
+        y: 1398
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed6a02fe588ad520800000000000000
+      internalID: 2727642465695329775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_129
+      rect:
+        serializedVersion: 2
+        x: 2672
+        y: 1282
+        width: 267
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f95f4c9e2aa652e0800000000000000
+      internalID: -2137333855973058058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_130
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 1378
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37638b9f87f697d0800000000000000
+      internalID: -2911867912886982850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_131
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 1387
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130b48d7515709fa0800000000000000
+      internalID: -5796003985265217487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_132
+      rect:
+        serializedVersion: 2
+        x: 2161
+        y: 1314
+        width: 100
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13e1074b43ba3290800000000000000
+      internalID: -7909812659627629796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_133
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 1362
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e470b5e65c894890800000000000000
+      internalID: -7473287801796004639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_134
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 1377
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd194e80e3e38bd00800000000000000
+      internalID: 988608554365915613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_135
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 1367
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a04056934305a980800000000000000
+      internalID: -8528406730536632156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_136
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 665
+        width: 372
+        height: 663
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48213c9f8355cc3c0800000000000000
+      internalID: -4337998637867789692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_137
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1172
+        width: 144
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b6590202c1951a0800000000000000
+      internalID: -6820389236364711160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_138
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1173
+        width: 346
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc230657b28cc9a00800000000000000
+      internalID: 764706125724529355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_139
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1109
+        width: 162
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4d946c12c0c3e30800000000000000
+      internalID: 4484472668154352876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_140
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 1238
+        width: 52
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0afe36b723e8f290800000000000000
+      internalID: -7856279790247020017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_141
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 1076
+        width: 384
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e9b951790e412c0800000000000000
+      internalID: -4461694391310115248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_142
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 1062
+        width: 344
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f0079583c7cb970800000000000000
+      internalID: 8772022755671412569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_143
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 1064
+        width: 231
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bd618e6c37eb6c0800000000000000
+      internalID: -4125732910490264725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_144
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 1303
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b3190a251c4aad0800000000000000
+      internalID: -2691814116635362511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_145
+      rect:
+        serializedVersion: 2
+        x: 2401
+        y: 1066
+        width: 271
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee7e5dc320f66170800000000000000
+      internalID: 8171482610470387428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_146
+      rect:
+        serializedVersion: 2
+        x: 2282
+        y: 1277
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a6e866ceaa5d070800000000000000
+      internalID: 8130592634596911687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_147
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 1256
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610196d48f8105910800000000000000
+      internalID: 1823985303814737942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_148
+      rect:
+        serializedVersion: 2
+        x: 2672
+        y: 1094
+        width: 268
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c714414d16f1240800000000000000
+      internalID: 4764634494282071166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_149
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1114
+        width: 68
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1211703a3528c18b0800000000000000
+      internalID: -5180122175653867231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_150
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 1231
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6be535597095720800000000000000
+      internalID: 2835305778336675507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_151
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 1189
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4e95e8d8b79ba30800000000000000
+      internalID: 4231549172800152781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_152
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 658
+        width: 356
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9799a96f7c032d250800000000000000
+      internalID: 5967886091613280633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_153
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 1129
+        width: 66
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a602529ef464d950800000000000000
+      internalID: 6472909608977565344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_154
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1114
+        width: 64
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881be4bb43eb83860800000000000000
+      internalID: 7509961512330375560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_155
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 1121
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b111115c7385900800000000000000
+      internalID: 673349463826307970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_156
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 1076
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d70240be1fbe4ee0800000000000000
+      internalID: -1274871505972230188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_157
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1076
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a96ec7e1fc56550800000000000000
+      internalID: 6153552195723106818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_158
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 1080
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0642071a925942920800000000000000
+      internalID: 2964658460751307872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_159
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 1076
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4ce2c4288ead110800000000000000
+      internalID: 1286596289889223886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_160
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 1086
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603ad7a6364cebe60800000000000000
+      internalID: 7980031521014522630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_161
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 1076
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cdb626a2747ca30800000000000000
+      internalID: 4235432221930675354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_162
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1085
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766df1adc45289500800000000000000
+      internalID: 403113178656921191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_163
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 1076
+        width: 77
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4152259d457e2a8f0800000000000000
+      internalID: -530607454466988780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_164
+      rect:
+        serializedVersion: 2
+        x: 2351
+        y: 1090
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b838546ca25d3e0800000000000000
+      internalID: -2029669026002400389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_165
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 932
+        width: 297
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143f4dc7459f79840800000000000000
+      internalID: 5230923633481020225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_166
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 656
+        width: 323
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bfbfba791ad2270800000000000000
+      internalID: 8227409767073315620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_167
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 656
+        width: 264
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257374d4cfddf6190800000000000000
+      internalID: -7966905140097108142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_168
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 1063
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2f87198c2f94160800000000000000
+      internalID: 7010401238226891465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_169
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 794
+        width: 306
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f168c5f50374bdbf0800000000000000
+      internalID: -298566677206104545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_170
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 655
+        width: 245
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756ed536e3bbdb590800000000000000
+      internalID: -7656757914830510505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_171
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 974
+        width: 134
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cd8bc568dcf71e0800000000000000
+      internalID: -2197812116168582025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_172
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 654
+        width: 265
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129004f2a877a7980800000000000000
+      internalID: -8540382307972806367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_173
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 974
+        width: 134
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfefbabf4856b1780800000000000000
+      internalID: -8711257432385650949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_174
+      rect:
+        serializedVersion: 2
+        x: 2194
+        y: 961
+        width: 82
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f079a094f1779fa0800000000000000
+      internalID: -5794037100375871242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_175
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 961
+        width: 53
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcff7534b03671a0800000000000000
+      internalID: -6812203835801469734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_176
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 961
+        width: 40
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db80059f4cf42040800000000000000
+      internalID: 4622096536321428437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_177
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 657
+        width: 365
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27da2f10b17bf6450800000000000000
+      internalID: 6084282948225510770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_178
+      rect:
+        serializedVersion: 2
+        x: 2192
+        y: 645
+        width: 185
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878e55e6313dbc470800000000000000
+      internalID: 8416052409080866936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_179
+      rect:
+        serializedVersion: 2
+        x: 2401
+        y: 636
+        width: 172
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35abe0f178c7bab70800000000000000
+      internalID: 8911353207466146387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_180
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 565
+        width: 120
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54dbf447b0ab0df0800000000000000
+      internalID: -212899848373152677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_181
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 704
+        width: 276
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f948fe4183782b0800000000000000
+      internalID: -5582431550533492904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_182
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 608
+        width: 277
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2924ee0b5a0c70d0800000000000000
+      internalID: -3423850230500284116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_183
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 276
+        height: 664
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fc0976bb2386d80800000000000000
+      internalID: -8257294136305987811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_184
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1
+        width: 292
+        height: 657
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e0c2f723d3039e0800000000000000
+      internalID: -1643746576898978250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_185
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 466
+        width: 202
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c24b29c6fbbaa5f0800000000000000
+      internalID: -744576119764991289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_186
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 466
+        width: 166
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b48da52710845aa0800000000000000
+      internalID: -6173168352313375568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_187
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 470
+        width: 362
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff999f2336f177d0800000000000000
+      internalID: -2922283983484379151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_188
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 440
+        width: 150
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4a9cbb88bf2f820800000000000000
+      internalID: 2950697270565774551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_189
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 470
+        width: 363
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a54788156544e50800000000000000
+      internalID: 6792649046163216963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_190
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 439
+        width: 149
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7c4771d248e6680800000000000000
+      internalID: -8759918895987111940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_191
+      rect:
+        serializedVersion: 2
+        x: 2224
+        y: 567
+        width: 48
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac94e3852f66ecc0800000000000000
+      internalID: -3682133438411531101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_192
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 432
+        width: 302
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ebca0ab31797590800000000000000
+      internalID: -7675979588963615119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_193
+      rect:
+        serializedVersion: 2
+        x: 2771
+        y: 474
+        width: 127
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd72d3715f558f4c0800000000000000
+      internalID: -4253555336906201123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_194
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 525
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9fe5a8cce023420800000000000000
+      internalID: 2608163405858535864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_195
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 321
+        width: 151
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b7eb7b03b2d97d0800000000000000
+      internalID: -2910122295970333901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_196
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 440
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9497f1ad6e32610800000000000000
+      internalID: 1595372517524589050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_197
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 440
+        width: 77
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f0273b07b938e00800000000000000
+      internalID: 1045850446829326180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_198
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 441
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f73bce5278a5160800000000000000
+      internalID: 7015067966537694982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_199
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 440
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0f0ea4ffb4b63a0800000000000000
+      internalID: -6671154863174258461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_200
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 439
+        width: 52
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b8fa57c598b6950800000000000000
+      internalID: 6443394722088061704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_201
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 431
+        width: 121
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cf8d98a639789f0800000000000000
+      internalID: -466241950621041534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_202
+      rect:
+        serializedVersion: 2
+        x: 2695
+        y: 313
+        width: 89
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374a088bb3c54a5e0800000000000000
+      internalID: -1899291731275242381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_203
+      rect:
+        serializedVersion: 2
+        x: 2727
+        y: 437
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d675d061828732490800000000000000
+      internalID: -7772236418347346067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_204
+      rect:
+        serializedVersion: 2
+        x: 2892
+        y: 419
+        width: 84
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d991ad33eaf9dc0800000000000000
+      internalID: -3629991236911653579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_205
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1
+        width: 344
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77b2dfda06157f70800000000000000
+      internalID: 9184271251052607359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_206
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 1
+        width: 344
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9198e8f94ef551a30800000000000000
+      internalID: 4185356864244844825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_207
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 332
+        width: 119
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90a851f699cff190800000000000000
+      internalID: -7926395169017388900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_208
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 369
+        width: 52
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e343c9db927691e0800000000000000
+      internalID: -2191438154970217495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_209
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 329
+        width: 67
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8664f49b86944c680800000000000000
+      internalID: -8735776663057512856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_210
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 329
+        width: 281
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddc236d2b2296480800000000000000
+      internalID: -8905548636655268391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_211
+      rect:
+        serializedVersion: 2
+        x: 2059
+        y: 323
+        width: 71
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebff69d59f6fb6320800000000000000
+      internalID: 2552405164712984510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_212
+      rect:
+        serializedVersion: 2
+        x: 2131
+        y: 322
+        width: 97
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155900a3c8a1d3ee0800000000000000
+      internalID: -1279837529532492463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_213
+      rect:
+        serializedVersion: 2
+        x: 2229
+        y: 323
+        width: 101
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee7705b5279d81c0800000000000000
+      internalID: -4499774264466506002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_214
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 319
+        width: 96
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a74992730fafa10800000000000000
+      internalID: 1944130308875254398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_215
+      rect:
+        serializedVersion: 2
+        x: 2427
+        y: 374
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e053f108eaf49c7c0800000000000000
+      internalID: -4050618778950617842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_216
+      rect:
+        serializedVersion: 2
+        x: 2461
+        y: 372
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9387ad6f3a1426700800000000000000
+      internalID: 532059878460127289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_217
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 320
+        width: 193
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778a574337c459b50800000000000000
+      internalID: 6599264886666406007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_218
+      rect:
+        serializedVersion: 2
+        x: 2511
+        y: 314
+        width: 183
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c7439c10e92dc20800000000000000
+      internalID: 3229817613285882906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_219
+      rect:
+        serializedVersion: 2
+        x: 2875
+        y: 391
+        width: 58
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e208cee60e9ff4d0800000000000000
+      internalID: -3098584265994534173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_220
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 1
+        width: 170
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8818a36d5bcab4280800000000000000
+      internalID: -9057956328542404216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_221
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 2
+        width: 152
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402464692fe619500800000000000000
+      internalID: 401223829995012612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_222
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 228
+        width: 123
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4ee1f7360db6610800000000000000
+      internalID: 1615614017095525588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_223
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 1
+        width: 266
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4ccdf02de0fa1e0800000000000000
+      internalID: -2184510998879353694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_224
+      rect:
+        serializedVersion: 2
+        x: 2450
+        y: 319
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da36634ae0a895d0800000000000000
+      internalID: -3055515419157316909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_225
+      rect:
+        serializedVersion: 2
+        x: 2295
+        y: 2
+        width: 151
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d0b607f3cd316b0800000000000000
+      internalID: -5326671769222050553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_226
+      rect:
+        serializedVersion: 2
+        x: 2467
+        y: 1
+        width: 180
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412f047423d4d3bb0800000000000000
+      internalID: -4954719136698535404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_227
+      rect:
+        serializedVersion: 2
+        x: 2648
+        y: 227
+        width: 78
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2d7b4e8318427d0800000000000000
+      internalID: -2944086175038057813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_228
+      rect:
+        serializedVersion: 2
+        x: 2728
+        y: 227
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de3838c443d49450800000000000000
+      internalID: 6094728488109489881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_229
+      rect:
+        serializedVersion: 2
+        x: 2787
+        y: 236
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb05773f137b8b40800000000000000
+      internalID: 5443571152518974463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_230
+      rect:
+        serializedVersion: 2
+        x: 2821
+        y: 236
+        width: 60
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dec6a2b62790a450800000000000000
+      internalID: 6098040087921479380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_231
+      rect:
+        serializedVersion: 2
+        x: 2942
+        y: 226
+        width: 42
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1522ddd3dfbd6d550800000000000000
+      internalID: 6185373018951066193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_232
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1
+        width: 225
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf84072cb3ac84a0800000000000000
+      internalID: -6589712126246088758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_233
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 181
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f4b1694dc9bf990800000000000000
+      internalID: -7351109529886830711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_234
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 1
+        width: 97
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4f5e035939c8bc0800000000000000
+      internalID: -3779483718290901791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_235
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 161
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8630a1165e73af460800000000000000
+      internalID: 7276189606286590824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_236
+      rect:
+        serializedVersion: 2
+        x: 2695
+        y: 1
+        width: 293
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e186139263d72ac40800000000000000
+      internalID: 5522113764682459166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: living_spirit_Rev03_237
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 1
+        width: 43
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524e4f49268fddc80800000000000000
+      internalID: -8296201836257024987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      living_spirit_Rev03_0: 725355018582523328
+      living_spirit_Rev03_1: 4365467913828890152
+      living_spirit_Rev03_10: -6603986223853213023
+      living_spirit_Rev03_100: -3113784334506098028
+      living_spirit_Rev03_101: 832496950504985620
+      living_spirit_Rev03_102: -1639746756108010098
+      living_spirit_Rev03_103: -4250899882958972762
+      living_spirit_Rev03_104: -6463492199353825431
+      living_spirit_Rev03_105: -1753369654227489441
+      living_spirit_Rev03_106: 606781341006277201
+      living_spirit_Rev03_107: -5936281115276908397
+      living_spirit_Rev03_108: -6909806420729511065
+      living_spirit_Rev03_109: -3405567025441886916
+      living_spirit_Rev03_11: 4061766296669832094
+      living_spirit_Rev03_110: 8208448963365851748
+      living_spirit_Rev03_111: -7472658175163838130
+      living_spirit_Rev03_112: 5504680878656635413
+      living_spirit_Rev03_113: 8831527561346665039
+      living_spirit_Rev03_114: 6737442385971413861
+      living_spirit_Rev03_115: -7914388534169681396
+      living_spirit_Rev03_116: 5673977207013945742
+      living_spirit_Rev03_117: -7503272342402920805
+      living_spirit_Rev03_118: 3016900251262999774
+      living_spirit_Rev03_119: -935497590095231505
+      living_spirit_Rev03_12: -62570403792304057
+      living_spirit_Rev03_120: 5685928442628645449
+      living_spirit_Rev03_121: -7589305562822478018
+      living_spirit_Rev03_122: 540287209122387690
+      living_spirit_Rev03_123: -3949885515165899161
+      living_spirit_Rev03_124: -8578499815352809145
+      living_spirit_Rev03_125: 3242051982599735520
+      living_spirit_Rev03_126: -3945300721569984673
+      living_spirit_Rev03_127: 6043143925064290623
+      living_spirit_Rev03_128: 2727642465695329775
+      living_spirit_Rev03_129: -2137333855973058058
+      living_spirit_Rev03_13: 1079317685625058901
+      living_spirit_Rev03_130: -2911867912886982850
+      living_spirit_Rev03_131: -5796003985265217487
+      living_spirit_Rev03_132: -7909812659627629796
+      living_spirit_Rev03_133: -7473287801796004639
+      living_spirit_Rev03_134: 988608554365915613
+      living_spirit_Rev03_135: -8528406730536632156
+      living_spirit_Rev03_136: -4337998637867789692
+      living_spirit_Rev03_137: -6820389236364711160
+      living_spirit_Rev03_138: 764706125724529355
+      living_spirit_Rev03_139: 4484472668154352876
+      living_spirit_Rev03_14: 7940092023337158014
+      living_spirit_Rev03_140: -7856279790247020017
+      living_spirit_Rev03_141: -4461694391310115248
+      living_spirit_Rev03_142: 8772022755671412569
+      living_spirit_Rev03_143: -4125732910490264725
+      living_spirit_Rev03_144: -2691814116635362511
+      living_spirit_Rev03_145: 8171482610470387428
+      living_spirit_Rev03_146: 8130592634596911687
+      living_spirit_Rev03_147: 1823985303814737942
+      living_spirit_Rev03_148: 4764634494282071166
+      living_spirit_Rev03_149: -5180122175653867231
+      living_spirit_Rev03_15: -4562021466039354138
+      living_spirit_Rev03_150: 2835305778336675507
+      living_spirit_Rev03_151: 4231549172800152781
+      living_spirit_Rev03_152: 5967886091613280633
+      living_spirit_Rev03_153: 6472909608977565344
+      living_spirit_Rev03_154: 7509961512330375560
+      living_spirit_Rev03_155: 673349463826307970
+      living_spirit_Rev03_156: -1274871505972230188
+      living_spirit_Rev03_157: 6153552195723106818
+      living_spirit_Rev03_158: 2964658460751307872
+      living_spirit_Rev03_159: 1286596289889223886
+      living_spirit_Rev03_16: 5926851957502103306
+      living_spirit_Rev03_160: 7980031521014522630
+      living_spirit_Rev03_161: 4235432221930675354
+      living_spirit_Rev03_162: 403113178656921191
+      living_spirit_Rev03_163: -530607454466988780
+      living_spirit_Rev03_164: -2029669026002400389
+      living_spirit_Rev03_165: 5230923633481020225
+      living_spirit_Rev03_166: 8227409767073315620
+      living_spirit_Rev03_167: -7966905140097108142
+      living_spirit_Rev03_168: 7010401238226891465
+      living_spirit_Rev03_169: -298566677206104545
+      living_spirit_Rev03_17: -931106491630109483
+      living_spirit_Rev03_170: -7656757914830510505
+      living_spirit_Rev03_171: -2197812116168582025
+      living_spirit_Rev03_172: -8540382307972806367
+      living_spirit_Rev03_173: -8711257432385650949
+      living_spirit_Rev03_174: -5794037100375871242
+      living_spirit_Rev03_175: -6812203835801469734
+      living_spirit_Rev03_176: 4622096536321428437
+      living_spirit_Rev03_177: 6084282948225510770
+      living_spirit_Rev03_178: 8416052409080866936
+      living_spirit_Rev03_179: 8911353207466146387
+      living_spirit_Rev03_18: -8388237967191007103
+      living_spirit_Rev03_180: -212899848373152677
+      living_spirit_Rev03_181: -5582431550533492904
+      living_spirit_Rev03_182: -3423850230500284116
+      living_spirit_Rev03_183: -8257294136305987811
+      living_spirit_Rev03_184: -1643746576898978250
+      living_spirit_Rev03_185: -744576119764991289
+      living_spirit_Rev03_186: -6173168352313375568
+      living_spirit_Rev03_187: -2922283983484379151
+      living_spirit_Rev03_188: 2950697270565774551
+      living_spirit_Rev03_189: 6792649046163216963
+      living_spirit_Rev03_19: -1472238037820237184
+      living_spirit_Rev03_190: -8759918895987111940
+      living_spirit_Rev03_191: -3682133438411531101
+      living_spirit_Rev03_192: -7675979588963615119
+      living_spirit_Rev03_193: -4253555336906201123
+      living_spirit_Rev03_194: 2608163405858535864
+      living_spirit_Rev03_195: -2910122295970333901
+      living_spirit_Rev03_196: 1595372517524589050
+      living_spirit_Rev03_197: 1045850446829326180
+      living_spirit_Rev03_198: 7015067966537694982
+      living_spirit_Rev03_199: -6671154863174258461
+      living_spirit_Rev03_2: 3112126572238263975
+      living_spirit_Rev03_20: -7110617199287400310
+      living_spirit_Rev03_200: 6443394722088061704
+      living_spirit_Rev03_201: -466241950621041534
+      living_spirit_Rev03_202: -1899291731275242381
+      living_spirit_Rev03_203: -7772236418347346067
+      living_spirit_Rev03_204: -3629991236911653579
+      living_spirit_Rev03_205: 9184271251052607359
+      living_spirit_Rev03_206: 4185356864244844825
+      living_spirit_Rev03_207: -7926395169017388900
+      living_spirit_Rev03_208: -2191438154970217495
+      living_spirit_Rev03_209: -8735776663057512856
+      living_spirit_Rev03_21: -1079220709250422
+      living_spirit_Rev03_210: -8905548636655268391
+      living_spirit_Rev03_211: 2552405164712984510
+      living_spirit_Rev03_212: -1279837529532492463
+      living_spirit_Rev03_213: -4499774264466506002
+      living_spirit_Rev03_214: 1944130308875254398
+      living_spirit_Rev03_215: -4050618778950617842
+      living_spirit_Rev03_216: 532059878460127289
+      living_spirit_Rev03_217: 6599264886666406007
+      living_spirit_Rev03_218: 3229817613285882906
+      living_spirit_Rev03_219: -3098584265994534173
+      living_spirit_Rev03_22: -5990957726016184888
+      living_spirit_Rev03_220: -9057956328542404216
+      living_spirit_Rev03_221: 401223829995012612
+      living_spirit_Rev03_222: 1615614017095525588
+      living_spirit_Rev03_223: -2184510998879353694
+      living_spirit_Rev03_224: -3055515419157316909
+      living_spirit_Rev03_225: -5326671769222050553
+      living_spirit_Rev03_226: -4954719136698535404
+      living_spirit_Rev03_227: -2944086175038057813
+      living_spirit_Rev03_228: 6094728488109489881
+      living_spirit_Rev03_229: 5443571152518974463
+      living_spirit_Rev03_23: 8507123426886658270
+      living_spirit_Rev03_230: 6098040087921479380
+      living_spirit_Rev03_231: 6185373018951066193
+      living_spirit_Rev03_232: -6589712126246088758
+      living_spirit_Rev03_233: -7351109529886830711
+      living_spirit_Rev03_234: -3779483718290901791
+      living_spirit_Rev03_235: 7276189606286590824
+      living_spirit_Rev03_236: 5522113764682459166
+      living_spirit_Rev03_237: -8296201836257024987
+      living_spirit_Rev03_24: -7646711246164335464
+      living_spirit_Rev03_25: -8695285540531130757
+      living_spirit_Rev03_26: 8945389191923062190
+      living_spirit_Rev03_27: -3537100008530388155
+      living_spirit_Rev03_28: -2722459927459372772
+      living_spirit_Rev03_29: -2576400125349945958
+      living_spirit_Rev03_3: 1166106552883538698
+      living_spirit_Rev03_30: 6595091771391889980
+      living_spirit_Rev03_31: 6545001563707161706
+      living_spirit_Rev03_32: 4059136096574628977
+      living_spirit_Rev03_33: 6704315556955588950
+      living_spirit_Rev03_34: 2249856521453281189
+      living_spirit_Rev03_35: -2005127982428470390
+      living_spirit_Rev03_36: 5633992981068111575
+      living_spirit_Rev03_37: -3470487778697537331
+      living_spirit_Rev03_38: -765451525668130537
+      living_spirit_Rev03_39: -7817027947013909602
+      living_spirit_Rev03_4: 5763066520413158888
+      living_spirit_Rev03_40: -3880829627468542294
+      living_spirit_Rev03_41: 5299836224007324079
+      living_spirit_Rev03_42: 6998350721182115972
+      living_spirit_Rev03_43: 6769881371049349849
+      living_spirit_Rev03_44: -7072192215978243845
+      living_spirit_Rev03_45: 4676449761676077354
+      living_spirit_Rev03_46: 6029902646242961931
+      living_spirit_Rev03_47: 201339610119211841
+      living_spirit_Rev03_48: -4974758225504847142
+      living_spirit_Rev03_49: 1823585083468347183
+      living_spirit_Rev03_5: -8299723245093863016
+      living_spirit_Rev03_50: 4849621583247966698
+      living_spirit_Rev03_51: 1421617665752724520
+      living_spirit_Rev03_52: 8027101155828973603
+      living_spirit_Rev03_53: 2707621829120424124
+      living_spirit_Rev03_54: -4659918475343648617
+      living_spirit_Rev03_55: 132779015039045060
+      living_spirit_Rev03_56: -5293579453452293374
+      living_spirit_Rev03_57: -3496450540548347760
+      living_spirit_Rev03_58: -4202689939792205443
+      living_spirit_Rev03_59: -5929136504754580453
+      living_spirit_Rev03_6: 6203646201175390192
+      living_spirit_Rev03_60: 2716830092576124115
+      living_spirit_Rev03_61: 215083783793622133
+      living_spirit_Rev03_62: 3244091675423397517
+      living_spirit_Rev03_63: -4174961830609512715
+      living_spirit_Rev03_64: 6181573196881514444
+      living_spirit_Rev03_65: 6081399761800580583
+      living_spirit_Rev03_66: 5192320532904606900
+      living_spirit_Rev03_67: -3202520374451804276
+      living_spirit_Rev03_68: -3784602662223709
+      living_spirit_Rev03_69: -349412175634101108
+      living_spirit_Rev03_7: 1855246947427008962
+      living_spirit_Rev03_70: 3273519173974964158
+      living_spirit_Rev03_71: 3914438137351913140
+      living_spirit_Rev03_72: -7832006910599720397
+      living_spirit_Rev03_73: 6564510311995130692
+      living_spirit_Rev03_74: -2441579085523397139
+      living_spirit_Rev03_75: -7002636483919242154
+      living_spirit_Rev03_76: 2164958686977778313
+      living_spirit_Rev03_77: 8946367409905091818
+      living_spirit_Rev03_78: 2363665024137038575
+      living_spirit_Rev03_79: 4831169813734659181
+      living_spirit_Rev03_8: 3212836853875202597
+      living_spirit_Rev03_80: -6681541478902847847
+      living_spirit_Rev03_81: 4248895861078740705
+      living_spirit_Rev03_82: 5811558151155434125
+      living_spirit_Rev03_83: 1707222833008062066
+      living_spirit_Rev03_84: -3504565841690561024
+      living_spirit_Rev03_85: 1232550326406392615
+      living_spirit_Rev03_86: -4033167990431709321
+      living_spirit_Rev03_87: 3754160739591247563
+      living_spirit_Rev03_88: 7121712408910608641
+      living_spirit_Rev03_89: 901031813528681838
+      living_spirit_Rev03_9: 1697377152680533395
+      living_spirit_Rev03_90: -7459323866262201074
+      living_spirit_Rev03_91: -3817534647990445343
+      living_spirit_Rev03_92: -364919917162145657
+      living_spirit_Rev03_93: 5140408785524052359
+      living_spirit_Rev03_94: -4687692370280969242
+      living_spirit_Rev03_95: -5661930446901463974
+      living_spirit_Rev03_96: 6894230774728901417
+      living_spirit_Rev03_97: 8968289212529869260
+      living_spirit_Rev03_98: 5618159901036841768
+      living_spirit_Rev03_99: -3657435259472500380
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
